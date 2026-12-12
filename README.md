@@ -1,7 +1,7 @@
 ## coming soon/ᐠ - ˕ -マ Ⳋ
-
+<img width="1390" height="120" alt="Tumblr_l_2780605466788890" src="https://github.com/user-attachments/assets/6b284c6d-a818-478a-8539-8d723a3e58fe" />
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&pause=1000&color=4a5b8c&center=true&vCenter=true&width=1200&lines=You're+not+hikaru,+are+you?" /> 
-<img width="350" height="150" alt="67f6119edb775bea63eff3f6088208ca" src="https://github.com/user-attachments/assets/77663008-1f70-4de8-aca6-27a6c7ddf9d0" />
+<img width="735" height="455" alt="e74dd3a2afcc9d0aa20be162115b4ec6" src="https://github.com/user-attachments/assets/c39097b0-3bce-4cd4-94b7-37f57bd1f614" />
 <br><br>
 <table width="70%">
 <tr>
